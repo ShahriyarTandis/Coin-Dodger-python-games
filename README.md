@@ -1,13 +1,32 @@
-# Python Games
-My games made with Python and Pygame.
+# 🎮 Python Games
 
-## Coin Dodger
-Collect coins and dodge the enemies.
+A collection of 2D games I build with Python and Pygame while learning game development.
 
-![Screenshot 1](image/Screenshot%201.png)
+## 🪙 Coin Dodger
 
-![Screenshot 2](image/Screenshot%202.png)
+An arcade game where you collect coins and dodge enemies. Every coin counts, and every mistake costs you.
 
-### How to run
+### 📸 Screenshots
+
+![Gameplay](image/Screenshot%201.png)
+
+![Gameplay](image/Screenshot%202.png)
+
+### ✨ Features
+- Score tracking
+- Lives system
+- On-screen score and lives display
+
+### 🛠️ Built With
+- Python
+- Pygame-ce
+
+### 🚀 How to Run
+1. Download this repository (Code → Download ZIP) and extract it.
+2. Open a terminal in the project folder.
+3. Run:
 pip install pygame-ce
 python coin_dodger.py
+
+## 👤 Author
+Shahriyar Tandis
