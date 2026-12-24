@@ -30,3 +30,4 @@ python coin_dodger.py
 
 ## 👤 Author
 Shahriyar Tandis
+شهریار تندیس
