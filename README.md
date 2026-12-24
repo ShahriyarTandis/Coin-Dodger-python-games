@@ -1,6 +1,6 @@
 # 🎮 Python Games
 
-A collection of 2D games I build with Python and Pygame while learning game development.
+A collection of 2D games designed and built with Python and Pygame. Each project focuses on simple, engaging gameplay with clear visuals and responsive action. More titles will be added to this collection over time.
 
 ## 🪙 Coin Dodger
 
