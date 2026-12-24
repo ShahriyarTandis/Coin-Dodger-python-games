@@ -29,5 +29,4 @@ pip install pygame-ce
 python coin_dodger.py
 
 ## 👤 Author
-Shahriyar Tandis
-شهریار تندیس
+Shahriyar Tandis | شهریار تندیس
